@@ -1,0 +1,5 @@
+total 8
+-rw-------. 1 u0_a375 u0_a375 22 Apr 18 18:04 otro.txt
+-rw-------. 1 u0_a375 u0_a375  0 Apr 18 22:25 output.txt
+-rw-------. 1 u0_a375 u0_a375  0 Apr 18 17:58 text1.txt
+-rw-------. 1 u0_a375 u0_a375 22 Apr 18 18:06 text2.txt
